@@ -38,11 +38,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </aside>
 
           {/* MAIN CONTENT */}
-          <main className="w-full px-4 py-4 md:ml-55">
+          <main className="flex w-full flex-1 flex-col px-4 py-4 md:ml-55">
             {children}
 
             {/* Footer credit (mobile only, after page content) */}
-            <div className="mt-10 block text-xs tracking-[0.2em] text-zinc-500 md:hidden">
+            <div className="mt-auto pt-10 block text-xs tracking-[0.2em] text-zinc-500 md:hidden">
               <FooterCredit />
             </div>
           </main>
